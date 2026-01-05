@@ -27,17 +27,16 @@ export class DiceGameComponent implements OnInit {
     dice1 = 1;
     dice2 = 1;
     history: Array<[number, number]> = [];
+    isWin = false;
 
     rollDice() {
         this.dice1 = Math.floor(Math.random() * 6) + 1;
         this.dice2 = Math.floor(Math.random() * 6) + 1;
+
+        this.isWin = this.dice1 + this.dice2 === 7;
       
         this.history = [...this.history, [this.dice1, this.dice2]];
       }      
-
-      get isWin(): boolean {
-        return this.dice1 + this.dice2 === 7;
-      }
       
       ngOnInit() {
         this.rollDice();

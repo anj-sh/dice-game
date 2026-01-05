@@ -1,0 +1,16 @@
+.roll-panel {
+    border: 2px solid black; 
+    width: 100px;
+    padding: 5px;
+    padding-bottom: 20px;
+    background: #e9fbe9;
+    text-align: center;
+  }
+
+button {
+    border: 1px solid black; 
+    background-color: aliceblue;
+    width: 50px;
+    padding: 5px;
+    border-radius: 10px;
+}
